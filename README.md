@@ -61,23 +61,49 @@ This repository is where I explore ideas, build utilities for my own needs, and 
 
 <hr style="border:1px solid #30363d;" />
 
-<h2 style="color:#58a6ff;">Usage & License Notice</h2>
+<h2 style="color:#58a6ff;">License</h2>
 
-<h3>Personal Use</h3>
-<p>Private users are free to use, copy, and fork any project in this repository.</p>
-
-<h3>Commercial / Enterprise Use</h3>
 <p>
-For any professional, corporate, or enterprise usage, explicit permission is required before using any code.
+All Rusty Suite programs are free software, released under the
+<b>GNU General Public License v3.0 or later</b> (GPL-3.0-or-later).
+The full text is in the <code>LICENSE</code> file of each project.
 </p>
 
-<p>Please contact me before integrating any project into a professional environment.</p>
+<p>You may, for any purpose, including professional and commercial use:</p>
+
+<ul>
+<li>Use the programs</li>
+<li>Study and modify the source code</li>
+<li>Share copies, modified or not</li>
+</ul>
+
+<p>
+When you distribute a program or a modified version, it must stay under the GPL-3.0-or-later,
+with its complete source code available and the license and copyright notices kept.
+</p>
+
+<hr style="border:1px solid #30363d;" />
+
+<h2 style="color:#58a6ff;">Contact and code signing</h2>
+
+<p>
+Author: <b>Alec Banziger</b><br/>
+Email: <a href="mailto:00my00@proton.me">00my00@proton.me</a>
+</p>
+
+<p>
+This contact links the Rusty Suite releases and their code signing certificate to their author.
+Use it to verify a signature or for any question about the projects.
+</p>
 
 <hr style="border:1px solid #30363d;" />
 
 <h2 style="color:#58a6ff;">Disclaimer</h2>
 
-<p>All software is provided "as is", without any warranty.</p>
+<p>
+All software is provided "as is", without any warranty, as stated in sections 15 and 16 of the
+GPL-3.0.
+</p>
 
 <p>I am not responsible for:</p>
 
