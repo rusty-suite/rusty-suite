@@ -1,5 +1,9 @@
 <div style="background-color:#0d1117; padding:20px; border-radius:10px; color:#c9d1d9; font-family:Arial, sans-serif;">
 
+<p align="center">
+<img src="assets/logo.png" width="128" alt="Rusty Suite logo" />
+</p>
+
 <h1 style="color:#58a6ff;">rusty-suite</h1>
 
 <p>
