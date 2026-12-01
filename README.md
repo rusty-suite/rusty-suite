@@ -91,7 +91,7 @@ with its complete source code available and the license and copyright notices ke
 <h2 style="color:#58a6ff;">Contact and code signing</h2>
 
 <p>
-Author: <b>Alec Banziger</b><br/>
+Author: <b>Alec Bänziger</b><br/>
 Email: <a href="mailto:00my00@proton.me">00my00@proton.me</a>
 </p>
 
